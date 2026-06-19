@@ -1,0 +1,151 @@
+Country,Year,Pollution
+India,2010,67.4
+India,2011,68.1
+India,2012,69.2
+India,2013,68.7
+India,2014,66.8
+India,2015,64.5
+India,2016,63.7
+India,2017,61.2
+India,2018,59.8
+India,2019,58.4
+India,2020,55.1
+India,2021,54.3
+India,2022,53.7
+India,2023,52.9
+India,2024,51.8
+China,2010,58.2
+China,2011,57.5
+China,2012,56.1
+China,2013,54.4
+China,2014,52.3
+China,2015,49.8
+China,2016,46.7
+China,2017,43.5
+China,2018,40.2
+China,2019,37.8
+China,2020,35.6
+China,2021,33.1
+China,2022,31.4
+China,2023,29.8
+China,2024,28.1
+United States,2010,10.8
+United States,2011,10.6
+United States,2012,10.4
+United States,2013,10.1
+United States,2014,9.9
+United States,2015,9.7
+United States,2016,9.4
+United States,2017,9.1
+United States,2018,8.9
+United States,2019,8.8
+United States,2020,8.5
+United States,2021,8.4
+United States,2022,8.3
+United States,2023,8.2
+United States,2024,8.1
+United Kingdom,2010,12.1
+United Kingdom,2011,11.8
+United Kingdom,2012,11.5
+United Kingdom,2013,11.3
+United Kingdom,2014,11.0
+United Kingdom,2015,10.8
+United Kingdom,2016,10.6
+United Kingdom,2017,10.4
+United Kingdom,2018,10.2
+United Kingdom,2019,10.0
+United Kingdom,2020,9.9
+United Kingdom,2021,9.8
+United Kingdom,2022,9.7
+United Kingdom,2023,9.6
+United Kingdom,2024,9.5
+Germany,2010,13.2
+Germany,2011,12.9
+Germany,2012,12.6
+Germany,2013,12.3
+Germany,2014,12.0
+Germany,2015,11.8
+Germany,2016,11.5
+Germany,2017,11.2
+Germany,2018,10.9
+Germany,2019,10.7
+Germany,2020,10.4
+Germany,2021,10.2
+Germany,2022,10.0
+Germany,2023,9.8
+Germany,2024,9.6
+Japan,2010,13.5
+Japan,2011,13.2
+Japan,2012,12.9
+Japan,2013,12.6
+Japan,2014,12.2
+Japan,2015,11.9
+Japan,2016,11.6
+Japan,2017,11.3
+Japan,2018,11.0
+Japan,2019,10.8
+Japan,2020,10.5
+Japan,2021,10.3
+Japan,2022,10.1
+Japan,2023,9.9
+Japan,2024,9.7
+Brazil,2010,16.4
+Brazil,2011,16.2
+Brazil,2012,16.0
+Brazil,2013,15.8
+Brazil,2014,15.6
+Brazil,2015,15.4
+Brazil,2016,15.2
+Brazil,2017,15.0
+Brazil,2018,14.8
+Brazil,2019,14.6
+Brazil,2020,14.4
+Brazil,2021,14.2
+Brazil,2022,14.0
+Brazil,2023,13.8
+Brazil,2024,13.6
+Russia,2010,19.5
+Russia,2011,19.2
+Russia,2012,18.9
+Russia,2013,18.6
+Russia,2014,18.3
+Russia,2015,18.0
+Russia,2016,17.7
+Russia,2017,17.4
+Russia,2018,17.1
+Russia,2019,16.8
+Russia,2020,16.5
+Russia,2021,16.2
+Russia,2022,15.9
+Russia,2023,15.6
+Russia,2024,15.3
+Australia,2010,8.7
+Australia,2011,8.6
+Australia,2012,8.5
+Australia,2013,8.4
+Australia,2014,8.3
+Australia,2015,8.2
+Australia,2016,8.1
+Australia,2017,8.0
+Australia,2018,7.9
+Australia,2019,7.8
+Australia,2020,7.7
+Australia,2021,7.6
+Australia,2022,7.5
+Australia,2023,7.4
+Australia,2024,7.3
+Canada,2010,9.5
+Canada,2011,9.4
+Canada,2012,9.3
+Canada,2013,9.2
+Canada,2014,9.1
+Canada,2015,9.0
+Canada,2016,8.9
+Canada,2017,8.8
+Canada,2018,8.7
+Canada,2019,8.6
+Canada,2020,8.5
+Canada,2021,8.4
+Canada,2022,8.3
+Canada,2023,8.2
+Canada,2024,8.1
